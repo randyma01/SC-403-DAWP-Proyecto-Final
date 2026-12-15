@@ -89,7 +89,9 @@
                             <td th:each="c : ${fila.celdas}">
                                 <button type="button" class="cl-celda" th:classappend="${c.estado}"
                                         th:disabled="${!c.seleccionable or c.espacioId != espacio.id}"
-                                        th:attr="data-hora=${@fmt.hora(fila.horaInicio)}, data-rango=${@fmt.rango(fila.horaInicio, fila.horaFin)}, data-nocturno=${!fila.horaInicio.isBefore(complejo.horaInicioNocturno)}"
+                                        th:data-hora="${fila.horaTexto}"
+                                        th:data-rango="${fila.rangoTexto}"
+                                        th:data-nocturno="${!fila.horaInicio.isBefore(complejo.horaInicioNocturno)}"
                                         th:text="#{${'celda.' + c.estado}}">Libre</button>
                             </td>
                         </tr>

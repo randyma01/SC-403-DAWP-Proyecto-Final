@@ -21,6 +21,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.LocalTime;
 import java.time.YearMonth;
+import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -121,6 +122,7 @@ public class ReservaController {
         model.addAttribute("complejo", espacio.getComplejo());
         model.addAttribute("fecha", fecha);
         model.addAttribute("hora", hora);
+        model.addAttribute("horaTexto", hora.format(DateTimeFormatter.ofPattern("HH:mm")));
         model.addAttribute("horaFin", hora.plusHours(1));
         model.addAttribute("equipamiento", equipamiento);
         model.addAttribute("servicios", servicios);

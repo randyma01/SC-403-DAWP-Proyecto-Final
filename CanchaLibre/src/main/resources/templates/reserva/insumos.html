@@ -28,7 +28,7 @@
           th:attr="data-pista=${base.subtotalPista}, data-iva=${base.porcentajeIva}, data-simbolo='₡'">
         <input type="hidden" name="espacioId" th:value="${espacio.id}">
         <input type="hidden" name="fecha" th:value="${fecha}">
-        <input type="hidden" name="hora" th:value="${@fmt.hora(hora)}">
+        <input type="hidden" name="hora" th:value="${horaTexto}">
 
         <div class="row g-4">
             <div class="col-lg-8">
